@@ -3761,7 +3761,7 @@ __metadata:
     lint-staged: ">=10"
     lucide-react: ^0.548.0
     luxon: ^2.4.0
-    match-sorter: ^6.3.1
+    match-sorter: ^8.0.0
     next: 15.5.29
     nookies: ^2.5.2
     notistack: 3.0.2
@@ -6879,13 +6879,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"match-sorter@npm:^6.3.1":
-  version: 6.3.4
-  resolution: "match-sorter@npm:6.3.4"
+"match-sorter@npm:^8.0.0":
+  version: 8.3.3
+  resolution: "match-sorter@npm:8.3.3"
   dependencies:
     "@babel/runtime": ^7.23.8
     remove-accents: 0.5.0
-  checksum: 950c1600173a639e216947559a389b64258d52f33aea3a6ddb97500589888b83c976a028f731f40bc08d9d8af20de7916992fabb403f38330183a1df44c7634b
+  checksum: 350bf3f1f64a98253a93f227e36cf4dc0654161f175179fbbc131b572162b0d6f46cc391bb05369fe67c2255c2e01ad2de91975ce31118285134d826be55986c
   languageName: node
   linkType: hard
 
