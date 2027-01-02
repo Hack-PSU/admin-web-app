@@ -198,7 +198,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.21.0, @babel/runtime@npm:^7.23.8":
+"@babel/runtime@npm:^7.21.0":
   version: 7.27.6
   resolution: "@babel/runtime@npm:7.27.6"
   checksum: 3f7b879df1823c0926bd5dbc941c62f5d60faa790c1aab9758c04799e1f04ee8d93553be9ec059d4e5882f19fe03cbe8933ee4f46212dced0f6d8205992c9c9a
@@ -3761,7 +3761,7 @@ __metadata:
     lint-staged: ">=10"
     lucide-react: ^0.548.0
     luxon: ^2.4.0
-    match-sorter: ^6.3.1
+    match-sorter: ^8.0.0
     next: 15.5.29
     nookies: ^2.5.2
     notistack: 3.0.2
@@ -6887,13 +6887,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"match-sorter@npm:^6.3.1":
-  version: 6.3.4
-  resolution: "match-sorter@npm:6.3.4"
+"match-sorter@npm:^8.0.0":
+  version: 8.4.14
+  resolution: "match-sorter@npm:8.4.14"
   dependencies:
-    "@babel/runtime": ^7.23.8
     remove-accents: 0.5.0
-  checksum: 950c1600173a639e216947559a389b64258d52f33aea3a6ddb97500589888b83c976a028f731f40bc08d9d8af20de7916992fabb403f38330183a1df44c7634b
+  checksum: c8817573fbae5702c299f2798067933a4a790f2511298c3355444b9aed84e607c00e2390ffa9d1e6d187c6f94d609ed5c8963d716e806086f9bb817e6d66ba51
   languageName: node
   linkType: hard
 
